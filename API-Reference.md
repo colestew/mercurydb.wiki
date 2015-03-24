@@ -1,7 +1,5 @@
 ##Introduction##
 
-Modern Database research and Database applications
-
 ###License
 
 MercuryDB (HgDB) is licensed under the MIT Open Source License
