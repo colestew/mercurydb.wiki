@@ -6,7 +6,7 @@ Modern Database research and Database applications
 
 MercuryDB (HgDB) is licensed under the MIT Open Source License
 
-Note about Examples in This Document
+###Note about Examples in This Document
 
 The Weborders example is located in the root folder of the repository. We will use an HgDB instance built from the weborders package from this example project to demonstrate every aspect of the API.
 
